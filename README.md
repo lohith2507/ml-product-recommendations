@@ -86,6 +86,7 @@ ml-product-recommendations/
 ├── finetune_colab.ipynb      # Unsloth Colab notebook (Llama 3.1 8B)
 ├── finetune_dataset.jsonl    # Generated fine-tuning chat dataset
 ├── demo.webp                 # Walkthrough demo animation
+├── ARCHITECTURE.md           # Architecture notes
 ├── dataset/
 │   └── amazon_categories.csv # Category seed data
 ├── requirements.txt          # Python dependencies
