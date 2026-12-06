@@ -69,6 +69,8 @@ This writes `products_text.index` (gitignored, via `*.index`) and `products_vect
 uvicorn app:app --reload --port 8000
 ```
 
+If port 8000 is already in use, pass a different `--port` value and open that port instead.
+
 ### 6. Open Dashboard
 Once Uvicorn logs that application startup is complete, visit [http://localhost:8000](http://localhost:8000)
 
