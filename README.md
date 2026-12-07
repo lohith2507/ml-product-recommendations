@@ -38,7 +38,7 @@ pip install -r requirements.txt
 ```
 
 ### 2. Set Up Environment
-Create a `.env` file. At least one LLM key is required for hybrid recommendations and the chatbot:
+Create a `.env` file in the repo root (it is gitignored, so keep keys out of commits). At least one LLM key is required for hybrid recommendations and the chatbot:
 
 | Variable | Required | Description |
 |----------|----------|-------------|
