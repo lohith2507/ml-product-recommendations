@@ -76,6 +76,15 @@ Once Uvicorn logs that application startup is complete, visit [http://localhost:
 
 Interactive Swagger API docs are available at [http://localhost:8000/docs](http://localhost:8000/docs)
 
+## 🧪 Run the Tests
+
+The tests in `tests/` use a temporary SQLite database and stub out Firestore, Pub/Sub, BigQuery and Vertex, so no API keys are needed:
+
+```bash
+pip install pytest
+python -m pytest tests/
+```
+
 ## 📂 Project Structure
 
 ```
